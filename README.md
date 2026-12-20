@@ -10,7 +10,7 @@ The **Build & Release** workflow (`.github/workflows/build.yaml`) runs **only** 
 
 - **OS**: a single CI environment row (recent Debian reference; see `matrix.py`), not one row per end-user distro.
 - **Boost**: one shared version for all builds (see `boost_version` in `matrix.py`). CI installs the **`libboost-all-dev_*` artefact** from **boost-builds** (same script as deluge-builds), not a source compile.
-- **libtorrent**: several **2.0.x** versions listed in the matrix.
+- **libtorrent**: **2.0.x** and **2.1.x** versions listed in the matrix.
 
 ## Debian packages
 
